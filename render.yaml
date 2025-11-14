@@ -1,0 +1,7 @@
+services:
+  - type: worker
+    name: ai-news-monitor
+    env: python
+    pythonVersion: "3.11"
+    buildCommand: "pip install -r requirements.txt"
+    startCommand: "python main.py schedule"
